@@ -1,0 +1,57 @@
+
+name: "Bug Report"
+description: "Found a bug in SaturnTags? Let us know!"
+title: "[BUG] "
+labels: ["bug"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping me improve the plugin!
+        Please provide the information below.
+
+  - type: input
+    id: minecraft
+    attributes:
+      label: "Minecraft Version"
+      placeholder: "Ex: 1.21.4"
+    validations:
+      required: true
+
+  - type: input
+    id: plugin
+    attributes:
+      label: "Plugin Version"
+      placeholder: "Ex: 1.0.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "Bug Description"
+      description: "Describe what happened. If possible, include a screenshot of the console."
+      placeholder: "Describe the issue..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to Reproduce"
+      description: "Which actions caused the bug?"
+      placeholder: |
+        1. I joined the server
+        2. I executed the command /tags
+        3. An error occurred
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Logs or Additional Information (Optional)"
+      description: "Paste any error messages from the console related to SaturnTags."
+    validations:
+      required: false
